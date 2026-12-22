@@ -1,4 +1,4 @@
-# 02d
+# 02d - Zero to Done
 A curated catalog and workshop of developer productivity tools, automation scripts, and workflow utilities built to eliminate repetitive tasks and speed up daily engineering.
 
 ## The philosophy of 02d
@@ -21,3 +21,14 @@ The toolbox is organized into categories of tools:
 
 - **Small and focused**: Each tool does one thing well and has minimal dependencies
 - **Discoverable and easy to use**: Clear naming, consistent interfaces, and good documentation
+
+## Tools
+
+| Tool | Category | Description | Quick Start |
+| --- | --- | --- | --- |
+| [fullstack-ts-monorepo-starter](./fullstack-ts-monorepo-starter/README.md) | `repos` | Idempotent bash scaffolder for a pnpm TypeScript monorepo with Next.js, Hono, Drizzle ORM, Zod, Biome, and Vitest. | `./scaffold.sh my-app` |
+| [git-multi-account-templates](./git-multi-account-templates/README.md) | `git` | Templates and configuration patterns for managing multiple Git accounts seamlessly on one machine. | See tool README |
+
+## Contributing
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for how to add a new tool or improve an existing one.

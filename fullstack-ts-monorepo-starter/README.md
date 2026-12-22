@@ -23,6 +23,14 @@ chmod +x scaffold.sh
 
 If you omit `my-app`, the script will prompt you for a repository name (and create `./<repo-name>` automatically).
 
+### Remote Quick Run
+
+Run the scaffolder directly without cloning `02d` (replace `<owner>` with your GitHub username/org):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/<owner>/02d/main/fullstack-ts-monorepo-starter/scaffold.sh | bash -s -- my-app --no-dev
+```
+
 ## Options
 
 | Option | Description |
