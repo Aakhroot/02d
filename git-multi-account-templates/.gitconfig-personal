@@ -1,0 +1,10 @@
+# Copy this file to ~/.gitconfig-personal
+# Generate its SSH key with:
+#   ssh-keygen -t ed25519 -C "your-personal@email.com" -f ~/.ssh/id_ed25519_personal
+
+[user]
+	name = Your Personal Name
+	email = your-personal@email.com
+
+[core]
+	sshCommand = ssh -i ~/.ssh/id_ed25519_personal -o IdentitiesOnly=yes

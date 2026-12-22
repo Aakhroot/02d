@@ -1,0 +1,10 @@
+# Copy this file to ~/.gitconfig-work
+# Generate its SSH key with:
+#   ssh-keygen -t ed25519 -C "your-work@company.com" -f ~/.ssh/id_ed25519_work
+
+[user]
+	name = Your Work Name
+	email = your-work@company.com
+
+[core]
+	sshCommand = ssh -i ~/.ssh/id_ed25519_work -o IdentitiesOnly=yes

@@ -1,0 +1,28 @@
+# Copy this file to ~/.gitconfig
+#
+# Each account is completely isolated by repository folder.
+# Git (and your IDE) automatically loads the matching account config
+# whenever you work inside that folder.
+
+[safe]
+	directory = /home/dev
+
+# Account 1: Personal
+[includeIf "gitdir:~/dev/personal/"]
+	path = ~/.gitconfig-personal
+
+# Account 2: Work
+[includeIf "gitdir:~/dev/work/"]
+	path = ~/.gitconfig-work
+
+# Add more accounts later by duplicating the block below:
+# [includeIf "gitdir:~/dev/<account-name>/"]
+# 	path = ~/.gitconfig-<account-name>
+
+# NOTE: If you want to prevent accidentally committing with the wrong
+# account outside the folders above, do NOT set a global [user] section here.
+# Use:
+#   [user]
+#   	useConfigOnly = true
+[user]
+	useConfigOnly = true
