@@ -1,0 +1,10 @@
+# Example config file for:
+#   ./setup-git-accounts.sh --config accounts.conf
+#
+# Format per line:
+#   label|git_name|git_email|repo_dir|key_path|repo1,repo2
+#
+# repo_dir, key_path, and repos are optional.
+
+personal|Your Personal Name|personal@example.com|~/dev/personal|~/.ssh/id_ed25519_personal|my-org/dotfiles,my-org/notes
+work|Your Work Name|work@company.com|~/dev/work|~/.ssh/id_ed25519_work|company/backend-api
