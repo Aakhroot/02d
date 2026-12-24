@@ -28,6 +28,8 @@ The toolbox is organized into categories of tools:
 | --- | --- | --- | --- |
 | [fullstack-ts-monorepo-starter](./fullstack-ts-monorepo-starter/README.md) | `repos` | Idempotent bash scaffolder for a pnpm TypeScript monorepo with Next.js, Hono, Drizzle ORM, Zod, Biome, and Vitest. | `./scaffold.sh my-app` |
 | [git-multi-account-templates](./git-multi-account-templates/README.md) | `git` | Templates and configuration patterns for managing multiple Git accounts seamlessly on one machine. | See tool README |
+| [multi-agent-repo-setup](./multi-agent-repo-setup/README.md) | `repos` | Idempotent bash script that sets up multi-agent rules (`AGENTS.md`, pointers), coordination docs, pre-commit hooks, and CI. | `./setup.sh /path/to/repo` |
+| [small-vps-setup](./small-vps-setup/README.md) | `repos` | Idempotent bash script that adds Dockerfiles, production Compose, deploy workflow, and `infra/` scripts for a small Linux VPS. | `./setup.sh /path/to/repo --deploy caddy` |
 
 ## Contributing
 
