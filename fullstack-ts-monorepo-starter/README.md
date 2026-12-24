@@ -6,6 +6,16 @@ An idempotent bash script (`scaffold.sh`) that scaffolds a production-ready **pn
 
 Starting a fullstack TypeScript monorepo from scratch requires wiring up workspaces, strict ESM `tsconfig` inheritance, shared validation schemas, end-to-end typed API clients, linting, testing, CI, and optional local Postgres. `scaffold.sh` automates all of that in one command so you can start building immediately.
 
+## Tech Stack
+
+```mermaid
+flowchart LR
+  Web["apps/web<br/>Next.js (App Router)"] -- "hc&lt;AppType&gt;" --> API["apps/api<br/>Hono + Vitest"]
+  API --> DB[("Postgres<br/>Drizzle ORM")]
+  Shared["packages/shared<br/>Zod Schemas &amp; Types"] -.-> Web
+  Shared -.-> API
+```
+
 ## Why It Is Helpful
 
 - **Idempotent**: Safe to re-run without overwriting your `.env`.
